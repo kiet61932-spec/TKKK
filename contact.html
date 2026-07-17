@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên Hệ</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #141817;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        nav { background: #333; padding: 1rem; text-align: center; width: 100%; }
+        nav a { color: white; margin: 0 1rem; text-decoration: none; }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+            margin-top: 50px;
+        }
+        h2 { margin-top: 0; color: #333; text-align: center; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        .contact-info { margin: 20px 0; }
+        .info-item { margin-bottom: 15px; display: flex; flex-direction: column; }
+        .label { font-weight: 600; color: #007bff; font-size: 14px; text-transform: uppercase; }
+        .value { color: #444; font-size: 16px; margin-top: 5px; text-decoration: none; }
+        a.value:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+    </nav>
+
+    <div class="card">
+        <h2>Thông Tin Liên Hệ</h2>
+        
+        <div class="contact-info">
+            <div class="info-item">
+                <span class="label">Email:</span>
+                <a class="value" href="mailto:kiet61932@gmail.com">kiet61932@gmail.com</a>
+            </div>
+            
+            <div class="info-item">
+                <span class="label">Số điện thoại:</span>
+                <a class="value" href="tel:0379248454">0379248454</a>
+            </div>
+            
+            <div class="info-item">
+                <span class="label">Địa chỉ:</span>
+                <span class="value">Số 16, Bình Hưng Hoà, Hồ Chí Minh, Việt Nam</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

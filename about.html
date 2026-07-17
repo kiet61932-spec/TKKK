@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giới Thiệu Bản Thân</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #030303;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        nav { background: #333; padding: 1rem; text-align: center; width: 100%; }
+        nav a { color: white; margin: 0 1rem; text-decoration: none; }
+        .card {
+            background: rgb(230, 226, 226);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            margin-top: 50px;
+        }
+        .avatar-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #007bff;
+            margin-bottom: 15px;
+        }
+        h1 { margin: 10px 0 5px; color: #333; }
+        .title { color: #007bff; font-weight: 600; margin-bottom: 15px; }
+        p { color: #666; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+    </nav>
+
+    <div class="card">
+        <!-- Đã sửa: Xóa dấu gạch chéo / trước tên ảnh -->
+        <img class="avatar-img" src="anh.jpg" alt="Avatar của tôi">
+        
+        <h1>Nguyễn Thanh Kiệt</h1>
+        <div class="title">Sinh Viên</div>
+        <p>Đẹp trai, hong dì là hong thể.</p>
+    </div>
+
+</body>
+</html>
